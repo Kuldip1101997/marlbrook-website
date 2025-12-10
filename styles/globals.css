@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Average+Sans&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Average+Sans&family=Bad+Script&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Average+Sans&family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Bad+Script&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Average+Sans&family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Bad+Script&display=swap');
+
+body {
+  /* color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb)); */
+  font-family: "Average Sans", sans-serif !important;
+}
+
+.BadScript {
+  font-family: "Bad Script", 'cursive';
+}
+
+.AveriaSerifLibre {
+  font-family: "Averia Serif Libre", serif;
+}
+
+.AveriaSansLibre {
+  font-family: "Averia Sans Libre", sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.react-multiple-carousel__arrow--right {
+  right: calc(0%) !important;
+  background: black !important;
+
+}
+
+.react-multiple-carousel__arrow::before {
+  color: white !important;
+}
+
+.react-multiple-carousel__arrow--left {
+  left: calc(0%) !important;
+  background: black !important;
+}
+
+.slider {
+  margin: 0 20px;
+  overflow: "hidden";
+  /* padding: 0px; */
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.custom-dot-list-style button {
+  border: none;
+  background: rgb(255, 68, 68);
+}
+
+.react-multi-carousel-dot.react-multi-carousel-dot--active button {
+  background: rgb(255, 68, 68) !important;
+}
+
+/* -------------- */
+
+.react-multiple-carousel__arrow--right {
+  right: calc(0%) !important;
+  background: transparent !important;
+}
+
+.react-multiple-carousel__arrow::before {
+  color: white !important;
+}
+
+.react-multiple-carousel__arrow--left {
+  left: calc(0%) !important;
+  background: transparent !important;
+}
+
+.slider {
+  margin: 0 20px;
+  overflow: "hidden";
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.custom-dot-list-style button {
+  border: none;
+  background: #FFCC00;
+}
+
+.react-multi-carousel-dot.react-multi-carousel-dot--active button {
+  background: #FFCC00 !important;
+}
